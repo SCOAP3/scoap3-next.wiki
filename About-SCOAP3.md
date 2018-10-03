@@ -6,7 +6,7 @@ SCOAP3 journals are open for any scientist to publish in without any financial b
 
 Table of content
 * The repository
-* * Purpose
-* * Compliance checks
-* * API
-* * OAI-PMH
+  * Purpose
+  * Compliance checks
+  * API
+  * OAI-PMH
