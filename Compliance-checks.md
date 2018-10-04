@@ -5,13 +5,13 @@ If either one of the following checks is not fulfilled, then the article will be
 
 ## Checks
 ### Arxiv number
-For each article from the partially covered journal, the primary arXiv category has to be one of the following: hep-ex, hep-lat, hep-ph, hep-th.
+For each article from the partially covered journal, the primary arXiv category has to be one of the following: `hep-ex, hep-lat, hep-ph, hep-th`.
 
 ### Files
-For each article there has to be an `xml` file with metadata information. Also there has to be a `pdf` and/or a `pdfa` fulltext file.
+For each article there has to be an `xml` file with metadata information. Also there has to be a `PDF` and/or a `PDF/A` fulltext file.
 
 ### Publication date
-Each article has to be available for our automatic harvester no later than 24 hours after its publication (DOI registration). We validate the date of publication through the [Crossref API](https://www.crossref.org/).
+Each article has to be available for our automatic harvester no later than **24 hours** after its publication (DOI registration). We validate the date of publication through the [Crossref API](https://www.crossref.org/).
 
 ### Founded by
 Each article has to include in it's text the `Founded by SCOAP3` marking.
