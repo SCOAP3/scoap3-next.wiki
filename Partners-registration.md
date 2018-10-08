@@ -1,4 +1,5 @@
 To register for usage of Tools and unlimited API please visit [Partners registration](https://beta.scoap3.org/partners/register) page and fill-in the form. All registrations from partner institutions will be accepted as soon as possible. 
+![Registration form for Tools & unlimited API](http://scoap3.org/wp-content/uploads/2018/10/Screenshot-2018-10-08-at-16.08.36.png)
 
 After your registration is accepted we will send you an email with your login and password to access your user page. Login page is located [here](https://beta.scoap3.org/login/) or accessible from the link in top right corner of SCOAP3 Repository page.
 
