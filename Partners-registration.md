@@ -2,7 +2,7 @@ To register for usage of Tools and unlimited API please visit [Partners registra
 
 After your registration is accepted we will send you an email with your login and password to access your user page. Login page is located [here](https://beta.scoap3.org/login/) or accessible from the link in top right corner of SCOAP3 Repository page.
 
-More information on user page, tools and API can be found under the below links:
+More information on user page, tools and API can be found by following the link below:
 * [User profile page](https://github.com/SCOAP3/scoap3-next/wiki/User-profile)
 * [Tools & authorized API access](https://github.com/SCOAP3/scoap3-next/wiki/Tools-&-authorized-API-access)
 * [API Documentation](https://github.com/SCOAP3/scoap3-next/wiki/API-documentation)
