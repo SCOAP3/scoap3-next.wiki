@@ -69,7 +69,7 @@ Bellow are the metadata of [record 43025](https://beta.scoap3.org/records/43025)
               u'subtitle': u'',
               u'title': u'Revisiting the Black Hole Entropy and the Information Paradox'}]}</pre>
 # JSON Schema
-Schema describing JSON used to export data from the repository is available here: `http://beta.scoap3.org/schemas/hep.json`.
+Schema describing JSON used to export data from the repository is available here: http://beta.scoap3.org/schemas/hep.json.
 
 # JSON tag description
 Most of the JSON fields are self explanatory but the summary can be found below.
