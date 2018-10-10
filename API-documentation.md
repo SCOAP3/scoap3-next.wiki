@@ -36,10 +36,211 @@ The `q` parameter contains a query search pattern. Pattern can be a **single sea
 * `authors.surname:Stoica`, `dois:"10.1155/2018/4130417"`
 * `authorscount:10` (not implemented yet)
 
-The final quer URL with url-encoding:
-`https://beta.scoap3.org/search?page=1&size=20&q=dois%2210.1155%2F2018%2F4130417%22`
+The final query URL with url-encoding:<br>
+`https://beta.scoap3.org/api/records/?q=dois%2210.1155%2F2018%2F4130417%22`
 
 ## Example result
+<pre>
+{
+  "aggregations": {
+    "collaboration": {
+      "buckets": [], 
+      "doc_count_error_upper_bound": 0, 
+      "sum_other_doc_count": 0
+    }, 
+    "country": {
+      "buckets": [
+        {
+          "doc_count": 1, 
+          "key": "Romania"
+        }
+      ], 
+      "doc_count_error_upper_bound": 0, 
+      "sum_other_doc_count": 0
+    }, 
+    "earliest_date": {
+      "buckets": [
+        {
+          "doc_count": 1, 
+          "key": 1514764800000, 
+          "key_as_string": "2018"
+        }
+      ]
+    }, 
+    "journal": {
+      "buckets": [
+        {
+          "doc_count": 1, 
+          "key": "Advances in High Energy Physics"
+        }
+      ], 
+      "doc_count_error_upper_bound": 0, 
+      "sum_other_doc_count": 0
+    }
+  }, 
+  "hits": {
+    "hits": [
+      {
+        "created": "2018-10-10T07:30:29.061397+00:00", 
+        "id": 43025, 
+        "links": {
+          "self": "https://beta.scoap3.org/api/records/43025"
+        }, 
+        "metadata": {
+          "$schema": "http://beta.scoap3.org/schemas/hep.json", 
+          "_collections": [
+            "Advances in High Energy Physics", 
+            "scoap3"
+          ], 
+          "_files": [
+            {
+              "bucket": "0369e325-67fc-4abe-bde3-d0d6c7387836", 
+              "checksum": "md5:8c329dea8584d00c850e6080d4ff2958", 
+              "filetype": "pdf", 
+              "key": "10.1155/2018/4130417.pdf", 
+              "size": 2440291, 
+              "version_id": "8ae5a108-b5b9-4136-919e-d05887716aa2"
+            }, 
+            {
+              "bucket": "0369e325-67fc-4abe-bde3-d0d6c7387836", 
+              "checksum": "md5:e88bf45da1b35b3f6d19033fd5cf0174", 
+              "filetype": "xml", 
+              "key": "10.1155/2018/4130417.xml", 
+              "size": 199651, 
+              "version_id": "0c5dc70f-9c00-40cd-9dbc-5a29f7de6e96"
+            }
+          ], 
+          "_oai": {
+            "id": "oai:beta.scoap3.org:43025", 
+            "sets": [
+              "AHEP"
+            ], 
+            "updated": "2018-10-10T14:30:07Z"
+          }, 
+          "abstracts": [
+            {
+              "source": "Hindawi", 
+              "value": "The black hole information paradox and the black hole entropy are currently extensively researched. The consensus about the solution of the information paradox is not yet reached, and it is not yet clear what can we learn about quantum gravity from these and the related research. It seems that the apparently irreducible paradoxes force us to give up on at least one well-established principle or another. Since we are talking about a choice between the principle of equivalence from general relativity and some essential principles from quantum theory, both being the most reliable theories we have, it is recommended to proceed with caution and search more conservative solutions. These paradoxes are revisited here, as well as the black hole complementarity and the firewall proposals, with an emphasis on the less obvious assumptions. Some arguments from the literature are reviewed, and new counterarguments are presented. Some less considered less radical possibilities are discussed, and a conservative solution, which is more consistent with both the principle of equivalence from general relativity and the unitarity from quantum theory, is discussed."
+            }
+          ], 
+          "acquisition_source": {
+            "date": "2018-10-10T16:30:07.208820", 
+            "method": "Hindawi", 
+            "source": "Hindawi", 
+            "submission_number": "f8534740cc9811e8af9e02163e01809a"
+          }, 
+          "additional_files": [
+            {
+              "access": "INSPIRE-HIDDEN", 
+              "description": "HINDAWI", 
+              "type": "Fulltext", 
+              "url": "http://downloads.hindawi.com/journals/ahep/2018/4130417.xml"
+            }
+          ], 
+          "arxiv_eprints": [
+            {
+              "value": "arXiv:1807.05864v1"
+            }
+          ], 
+          "authors": [
+            {
+              "affiliations": [
+                {
+                  "country": "Romania", 
+                  "value": "Department of Theoretical Physics, National Institute of Physics and Nuclear Engineering \u2013 Horia Hulubei, Bucharest, Romania"
+                }
+              ], 
+              "full_name": "Stoica, Ovidiu Cristinel", 
+              "given_names": "Ovidiu Cristinel", 
+              "orcid": "0000-0002-2765-1562", 
+              "raw_name": "Stoica, Ovidiu Cristinel", 
+              "surname": "Stoica"
+            }
+          ], 
+          "collections": [
+            {
+              "primary": "Advances in High Energy Physics"
+            }
+          ], 
+          "control_number": "43025", 
+          "copyright": [
+            {
+              "holder": "", 
+              "material": "", 
+              "statement": "Copyright \u00a9 2018 Ovidiu Cristinel Stoica.", 
+              "year": "2018"
+            }
+          ], 
+          "dois": [
+            {
+              "value": "10.1155/2018/4130417"
+            }
+          ], 
+          "earliest_date": "2018-10-10", 
+          "file_urls": [
+            "http://downloads.hindawi.com/journals/ahep/2018/4130417.pdf", 
+            "http://downloads.hindawi.com/journals/ahep/2018/4130417.a.pdf"
+          ], 
+          "files": [
+            {
+              "checksum": "8c329dea8584d00c850e6080d4ff2958", 
+              "path": "full/0db88aed11daf6e003416ae1f02309557cabdd18.pdf", 
+              "url": "http://downloads.hindawi.com/journals/ahep/2018/4130417.pdf"
+            }, 
+            {
+              "checksum": "9e282dab0b4d4af817e829271916a1c2", 
+              "path": "full/a006a6db54ff60dc63c07069c77100d28b3a1457.pdf", 
+              "url": "http://downloads.hindawi.com/journals/ahep/2018/4130417.a.pdf"
+            }
+          ], 
+          "imprints": [
+            {
+              "date": "2018-10-10", 
+              "publisher": "Hindawi"
+            }
+          ], 
+          "license": [
+            {
+              "license": "CC-BY-3.0", 
+              "url": "http://creativecommons.org/licenses/by/3.0/"
+            }
+          ], 
+          "page_nr": [
+            "16"
+          ], 
+          "publication_info": [
+            {
+              "artid": "", 
+              "journal_issue": "", 
+              "journal_title": "Advances in High Energy Physics", 
+              "journal_volume": "", 
+              "note": "", 
+              "page_end": "", 
+              "page_start": "4130417", 
+              "pubinfo_freetext": "", 
+              "year": 2018
+            }
+          ], 
+          "record_creation_date": "2018-10-10T09:30:28.748623", 
+          "titles": [
+            {
+              "source": "Hindawi", 
+              "subtitle": "", 
+              "title": "Revisiting the Black Hole Entropy and the Information Paradox"
+            }
+          ]
+        }, 
+        "updated": "2018-10-10T14:30:07.786120+00:00"
+      }
+    ], 
+    "total": 1
+  }, 
+  "links": {
+    "self": "https://beta.scoap3.org/api/records/?sort=record_creation_date&q=dois%2210.1155%2F2018%2F4130417%22&page=1&size=10"
+  }
+}
+</pre>
+
 # Metadata
 ## Example record
 Bellow are the metadata of [record 43025](https://beta.scoap3.org/records/43025).
