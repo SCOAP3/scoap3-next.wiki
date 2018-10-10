@@ -1,7 +1,7 @@
 # Using the API
 SCOAP3 API allow search and harvest of all articles metadata and its fulltext files. The limitation is that maximum number of articles metadata downloaded per request is 10; this can be changed when using the **unlimited API** as a [registered partner](https://github.com/SCOAP3/scoap3-next/wiki/For-partners). All data are exported in JSON format
 ## Basic request
-Base URL for SCOAP3 API is: `https://beta.scoap3.org/api/records`. To perform an easy search one can use the `p` parameter to specify a single search pattern.
+Base URL for SCOAP3 API is: `https://beta.scoap3.org/api/records`. To perform an easy search one can use the `q` parameter to specify a single search pattern.
 **Example URL:** `https://beta.scoap3.org/api/records/?p=higgs`
 ## Request parameters
 <table>
@@ -13,7 +13,7 @@ Base URL for SCOAP3 API is: `https://beta.scoap3.org/api/records`. To perform an
  </thead>
  <tbody>
   <tr>
-    <td><b>p</b></td>
+    <td><b>q</b></td>
     <td>pattern</td>
   </tr>
   <tr>
@@ -28,13 +28,16 @@ Base URL for SCOAP3 API is: `https://beta.scoap3.org/api/records`. To perform an
 </table>
 
 ## Search pattern parameters
-The `p` parameter contains a query search pattern. Pattern can be a **single search term**, contain a **logical operator AND, OR**, use any of metadata JSON fields or use additional filters.
+The `q` parameter contains a query search pattern. Pattern can be a **single search term**, contain a **logical operator AND, OR**, use any of metadata JSON fields or use additional filters.
 
 **Examples of search patterns:**
 * `higgs`
 * `ATLAS OR CMS`
-* `authors.surname:Stoica`, `dois:10.1155/2018/4130417`
+* `authors.surname:Stoica`, `dois:"10.1155/2018/4130417"`
 * `authorscount:10` (not implemented yet)
+
+The final quer URL with url-encoding:
+`https://beta.scoap3.org/search?page=1&size=20&q=dois%2210.1155%2F2018%2F4130417%22`
 
 ## Example result
 # Metadata
