@@ -26,6 +26,7 @@ Base URL for SCOAP3 API is: `https://beta.scoap3.org/api/records`. To perform an
   </tr>
 </tbody>
 </table>
+
 ## Search pattern parameters
 The `p` parameter contains a query search pattern. Pattern can be a **single search term**, contain a **logical operator AND, OR**, use any of metadata JSON fields or use additional filters.
 
