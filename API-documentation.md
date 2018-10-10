@@ -1,4 +1,9 @@
-# Example record
+# Using the repository
+## Basic request
+## Request parameters
+## Results limit
+# Metadata
+## Example record
 Bellow are the metadata of [record 43025](https://beta.scoap3.org/records/43025).
 <pre>{u'$schema': u'http://beta.scoap3.org/schemas/hep.json',
  u'_collections': [u'Advances in High Energy Physics', u'scoap3'],
@@ -68,10 +73,10 @@ Bellow are the metadata of [record 43025](https://beta.scoap3.org/records/43025)
  u'titles': [{u'source': u'Hindawi',
               u'subtitle': u'',
               u'title': u'Revisiting the Black Hole Entropy and the Information Paradox'}]}</pre>
-# JSON Schema
+## JSON Schema
 Schema describing JSON used to export data from the repository is available here: http://beta.scoap3.org/schemas/hep.json.
 
-# JSON tag description
+## JSON tag description
 Most of the JSON fields are self explanatory but the summary can be found below.
 <table>
  <thead>
