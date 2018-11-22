@@ -1,4 +1,4 @@
-The search on the repository website has similar features as the [API search](https://github.com/SCOAP3/scoap3-next/wiki/API-documentation), but a more user-friendly access.
+The search on the repository website has similar features as the [API search](https://github.com/SCOAP3/scoap3-next/wiki/API-documentation) with a user-friendly interface.
 
 ### Search by journal
 * It is possible to browse articles from a given journal by selecting the journal on the main page or later from the menu on the left. 
