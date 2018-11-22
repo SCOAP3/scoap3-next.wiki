@@ -7,6 +7,7 @@ SCOAP3 journals are open for any scientist to publish without any financial barr
 Table of content
 * [The repository](https://github.com/SCOAP3/scoap3-next/wiki/The-repository)
   * [Compliance checks](https://github.com/SCOAP3/scoap3-next/wiki/Compliance-checks)
+  * [Search](https://github.com/SCOAP3/scoap3-next/wiki/Search)
 * [For partners](https://github.com/SCOAP3/scoap3-next/wiki/For-partners)
   * [Registration](https://github.com/SCOAP3/scoap3-next/wiki/Partners-registration)
   * [User profile](https://github.com/SCOAP3/scoap3-next/wiki/User-profile)
