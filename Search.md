@@ -5,7 +5,7 @@ The search on the repository website has similar features as the [API search](ht
 * Also you can write the name of the journal as a query: `journal:"Acta Physica Polonica B"` or with abbreviation `journal:APPB` as well.
 
 ### Search by date
-It is possible to use the `date` label in the search text: `date:2019-01-02`. Ranges can also be used: `date:>2019-01-01`. Note that `date:2019` is equivalent to `date:2019-01-01`.
+It is possible to use the `date` label in the search text: `date:2019-01-02`. Ranges can also be used, e.g. every article after 2019. 01. 01: `date:>2019-01-01`. Note that `date:2019` is equivalent to `date:2019-01-01`.
 
 ### Search by year
 * After selecting a journal or entering a search text, it is the easiest to select the desired years from the year selector on the left. It is also possible to select a year range.
