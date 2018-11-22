@@ -9,7 +9,7 @@ It is possible to use the `date` label in the search text: `date:2019-01-02`. Ra
 
 ### Search by year
 * After selecting a journal or entering a search text, it is the easiest to select the desired years from the year selector on the left. It is also possible to select a year range.
-* Another possibility is to use the `year` label in the search text: `year:2019`.
+* Another possibility is to use the `year` label in the search text: `year:2019`. It is also possible to use range search here, e.g. all articles published in 2017 or later: `year:>=2017`.
 
 ### Search by country
 * After selecting a journal or entering a search text, it is the easiest to select the desired countries from the lest. Note that only articles that have affiliation with *all* selected countries will be displayed. The list of available countries always depends on the current results, so if there is no article associated with a country that country won't be displayed in the filter.
