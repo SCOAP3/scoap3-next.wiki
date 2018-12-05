@@ -23,3 +23,4 @@ schedule_crawl(workflow="articles_upload", spider="Springer", package_path="file
 
 # Harvesting docs
 * APS: http://harvest.aps.org
+* Elsevier: https://www.elsevier.com/authors/author-schemas/elsevier-xml-dtds-and-transport-schemas
