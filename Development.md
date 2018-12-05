@@ -20,3 +20,6 @@ In scoap3 shell
 from inspire_crawler.tasks import schedule_crawl 
 schedule_crawl(workflow="articles_upload", spider="Springer", package_path="file:///eos/project/s/scoap3repo/BETA/harvesting/Springer/download/JHEP/ftp_PUB_18-11-21_08-01-20.zip",ftp_netrc="/opt/scoap3/var/scoap3-instance/harvesting_config/springer_netrc")
 ```
+
+# Harvesting docs
+* APS - http://harvest.aps.org
