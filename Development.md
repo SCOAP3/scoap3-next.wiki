@@ -22,4 +22,4 @@ schedule_crawl(workflow="articles_upload", spider="Springer", package_path="file
 ```
 
 # Harvesting docs
-* APS - http://harvest.aps.org
+* APS: http://harvest.aps.org
