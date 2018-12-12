@@ -1,30 +1,34 @@
-The search tool on the repository website has similar features as the [API search](https://github.com/SCOAP3/scoap3-next/wiki/API-documentation) with an important improvement, a user-friendly interface. 
+The search tool available on the repository website is a friendly UI for [API search](https://github.com/SCOAP3/scoap3-next/wiki/API-documentation). There are typically a few ways to get the expected results for all kind of searches. Bellow you can find a guide to most of them.
 
 ### Search by journal
-To get wanted result there are two possibilities
-* Browsing an articles from a given journal by selecting the journal on the main page or later from the menu on the left.
-* Enter the name of the journal as a query: `journal:"Acta Physica Polonica B"` or with abbreviation `journal:APPB`.
+* Select a journal name from the list of journals on the main page,
+* On the search results page, select a `Journal` filter from the facet on the left hand side,
+* Enter the name of the journal as a query using `journal` keyword:
+  * `journal:"Acta Physica Polonica B"`,
+  * or using abbreviation `journal:APPB`.
 
-### By date
-* The date label in the search text. Example: `date:2019-01-02`. 
-* Ranges (e.g. every article after 2019. 01. 01): `date:>2019-01-01`. 
+### Search by year
+* Enter the desired year as a query using `year` keyword:
+  * `year:2019`,
+  * or a range search: `year:>=2017` - all articles published in 2017 or later
+* On the search results page, use a `Year` filter from the facet on the left hand side - this supports a single year or a range.
+
+### Search by date
+* Enter the desired date as a query using `date` keyword:
+  * `date:2019-01-02`,
+  * or a range search: `date:>2018-01-01` - all articles after 1st of January 2018
 
 Note: `date:2019` is equivalent to `date:2019-01-01`.
 
-### By year
-After selecting a journal or entering a search text, it is the easiest to select the desired years from the year selector on the left. It is also possible to:
-* Select a year range e.g.
-* Use the year label in the search text, e.g.: `year:2019`. 
-* Use range search here, e.g. all articles published in 2017 or later: `year:>=2017`.
+### Search by country
+* On the main page select tab SCOAP3 partner countries and select one of the countries on the list.
+* On the results page, use a Country filter from the facet on the left hand side - this supports multiple selections.
+* Enter the desired country as a query using `country` keyword: `country:Hugnary` or `country:USA`
 
-### By country
-* Select the desired countries from the list. 
-* Other possibility is to use the search text, e.g. `country:Hugnary`.
+Note: only articles that have affiliation with all selected countries will be displayed. The list of available countries (visible in facets) always depends on the current results, so if there is no article associated with a country that country won't be displayed in the filter.
 
-Note: only articles that have affiliation with all selected countries will be displayed. The list of available countries always depends on the current results, so if there is no article associated with a country that country won't be displayed in the filter.
-
-### By author
-Add desired author to the search text as e.g. `author:"John Doe"`.
+### Search by author
+Enter the desired author as a query using `author` keyword: `author:"John Doe"`.
 
 ### By author count
 Not supported yet.
@@ -39,7 +43,7 @@ Add desired doi to the search text, e.g. `doi:"10.1016/j.physletb.2018.01.002"`.
 Search directly with the arXiv ID, without additional labels, e.g. `1808.02380`. 
 
 ### Advanced searches
-If there is more then one phrase in the search text, those will be connected with logical `AND`.
+If there is more than one phrase in the search text, those will be connected with logical `AND`.
 * E.g. articles that are affiliated with Hungary and China. 
   * `country:Hungary country:China`
   * `country:Hungary AND country:China`
