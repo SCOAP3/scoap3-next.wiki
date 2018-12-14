@@ -30,24 +30,24 @@ Note: only articles that have affiliation with all selected countries will be di
 ### Search by author
 Enter the desired author as a query using `author` keyword: `author:"John Doe"`.
 
-### By author count
+### Search by author count
 Not supported yet.
 
-### By author affiliation
-Use the `affiliation` label to look for specific affiliations, e.g. `affiliation:"University of Oklahoma"`.
+### Search by author affiliation
+Enter the desired affiliation as a query using `affiliation` keyword: `affiliation:"University of Oklahoma"`.
 
-### By doi
-Add desired doi to the search text, e.g. `doi:"10.1016/j.physletb.2018.01.002"`.
+### Search by DOI
+Enter the desired DOI as a query using `doi` keyword: `doi:"10.1016/j.physletb.2018.01.002"`.
 
-### By arXiv
-Search directly with the arXiv ID, without additional labels, e.g. `1808.02380`. 
+### Search by arXiv
+Search directly with the arXiv ID, without additional keywords: `1808.02380`. 
 
 ### Advanced searches
 If there is more than one phrase in the search text, those will be connected with logical `AND`.
-* E.g. articles that are affiliated with Hungary and China. 
+* articles that are affiliated with Hungary and China. 
   * `country:Hungary country:China`
   * `country:Hungary AND country:China`
 It is also possible to use the logical `OR` keyword if needed.
-    • E.g. articles that are affiliated with Hungary or China. `country:Hungary OR country:China` 
+* articles that are affiliated with Hungary or China: `country:Hungary OR country:China` 
 
 Note: keywords are case-sensitive.
