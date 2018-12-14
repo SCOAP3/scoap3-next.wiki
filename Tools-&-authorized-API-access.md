@@ -4,7 +4,7 @@ TODO
 # Authorized API access
 When you are a SCOAP3 partner it is much easier to harvest the API. When you register as a partner to Tools & unlimited API you will be able to [[generate a token|User-profile#token_generation]] which will allow you to run your API queries as logged-in user. The benefit of this is unlimited* number of records returned by API in one query. Without the token, number of records returned by single query is limited to 10 what forces the user to "scroll through the result pages", generate links to the next page, watchout for the errors and server ban for too many requests.
 
-_*In practice the number of records is limited to ~10000 due to performance reasons, but this should be more than enough for 99% of users._
+_*In practice the number of records is limited to ~10000 due to performance reasons._
 
 ## API token usage
 When you want to make an authorized usage of the API you need to include your token in the query you make - more about using an API [here](). Let's take an example query like:
