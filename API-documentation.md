@@ -1,5 +1,5 @@
 # Using the API
-SCOAP3 API allow search and harvest of all articles metadata and its fulltext files. The limitation is that maximum number of articles metadata downloaded per request is 10; this can be changed when using the **unlimited API** as a [registered partner](https://github.com/SCOAP3/scoap3-next/wiki/For-partners). All data are exported in JSON format
+SCOAP3 API allows search and harvest of all articles metadata and its fulltext files. The limitation is that maximum number of articles metadata downloaded per request is 10; this can be changed when using the **unlimited API** as a [registered partner](https://github.com/SCOAP3/scoap3-next/wiki/For-partners). All data are exported in JSON format
 ## Basic request
 Base URL for SCOAP3 API is: `https://beta.scoap3.org/api/records`. To perform an easy search one can use the `q` parameter to specify a single search pattern.
 **Example URL:** `https://beta.scoap3.org/api/records/?p=higgs`
