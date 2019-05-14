@@ -434,21 +434,21 @@ Most of the JSON fields are self explanatory but the summary can be found below.
 </td>
 </tr>
 <tr>
-<td><b>page_nr</b></td>
+<td><b>page_nr</b> (optional)</td>
     <td>number of pages</td>
 </tr>
 <tr>
 <td><b>publication_info</b></td>
     <td>bibliographic information about article<br>
-<i>material</i> - type of the paper: article, corrigendum, addendum, erratum<br>
-<i>artid</i> - publishers article ID<br>
-<i>journal_issue</i> - issue of journal<br>
+<i>material</i> (optional) - type of the paper: article, corrigendum, addendum, erratum<br>
+<i>artid</i> (optional) - publishers article ID<br>
+<i>journal_issue</i> (optional) - issue of journal<br>
 <i>journal_title</i> - title of journal<br>
-<i>journal_volume</i> - volume of journal<br>
-<i>note</i> - publication notes<br>
-<i>page_end</i> - ending page of article<br>
-<i>page_start</i> - starting page of article<br>
-<i>pubinfo_freetext</i> - publication infomrmation<br>
+<i>journal_volume</i> (optional) - volume of journal<br>
+<i>note</i> (optional) - publication notes<br>
+<i>page_end</i> (optional) - ending page of article<br>
+<i>page_start</i> (optional) - starting page of article<br>
+<i>pubinfo_freetext</i> (optional) - publication infomrmation<br>
 <i>year</i> - publication year<br>
 </td>
 </tr>
