@@ -30,9 +30,6 @@ Note: only articles that have affiliation with all selected countries will be di
 ### Search by author
 Enter the desired author as a query using `author` keyword: `author:"John Doe"`.
 
-### Search by author count
-Not supported yet.
-
 ### Search by author affiliation
 Enter the desired affiliation as a query using `affiliation` keyword: `affiliation:"University of Oklahoma"`.
 
