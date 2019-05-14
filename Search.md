@@ -1,8 +1,8 @@
-The search tool available on the repository website is a friendly UI for [API search](https://github.com/SCOAP3/scoap3-next/wiki/API-documentation). There are typically a few ways to get the expected results for all kind of searches. Bellow you can find a guide to most of them.
+The search tool available on the repository website is a friendly UI for [API search](https://github.com/SCOAP3/scoap3-next/wiki/API-documentation). There are typically a few ways to get the expected results for all kind of searches. Below you can find a guide to most of them.
 
 ### Search by journal
-* Select a journal name from the list of journals on the main page,
-* On the search results page, select a `Journal` filter from the facet on the left hand side,
+* Select a journal name from the list of journals on the main page, or
+* On the search results page, select a `Journal` filter from the facet on the left hand side,or
 * Enter the name of the journal as a query using `journal` keyword:
   * `journal:"Acta Physica Polonica B"`,
   * or using abbreviation `journal:APPB`.
@@ -21,8 +21,8 @@ The search tool available on the repository website is a friendly UI for [API se
 Note: `date:2019` is equivalent to `date:2019-01-01`.
 
 ### Search by country
-* On the main page select tab SCOAP3 partner countries and select one of the countries on the list.
-* On the results page, use a Country filter from the facet on the left hand side - this supports multiple selections.
+* On the main page select tab SCOAP3 partner countries and select one of the countries on the list, or
+* on the results page, use a Country filter from the facet on the left hand side - this supports multiple selections.
 * Enter the desired country as a query using `country` keyword: `country:Hugnary` or `country:USA`
 
 Note: only articles that have affiliation with all selected countries will be displayed. The list of available countries (visible in facets) always depends on the current results, so if there is no article associated with a country that country won't be displayed in the filter.
