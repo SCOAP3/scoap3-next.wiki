@@ -1,5 +1,7 @@
 The search tool available on the repository website is a friendly interface for the [API search](https://github.com/SCOAP3/scoap3-next/wiki/API-documentation) and is based on [ElasticSerach 2.4.1](https://www.elastic.co/guide/en/elasticsearch/reference/2.4/index.html). Here a summary is provided for the most frequent queries.
 
+*Note: ElasticSearch 2.4 will be upgraded to version 6 in the near future.*
+
 # Facets
 The website provides the possibility to filter for date, country and journal through facets. These are visible before entering a search query and after it as well. On the results page there can be found the following facets:
  * Year: filters for the publication date. It is possible to select a single year or a range as well.
