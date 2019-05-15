@@ -1,4 +1,4 @@
-The search tool available on the repository website is a friendly interface for the [API search](https://github.com/SCOAP3/scoap3-next/wiki/API-documentation) and is based on [ElasticSerach 2.4.1](https://www.elastic.co/guide/en/elasticsearch/reference/2.4/index.html). Here a summary is provided for the most frequent queries. For more advanced usage consulting the [ElasticSearch Query String documentation](https://www.elastic.co/guide/en/elasticsearch/reference/2.4/query-dsl-query-string-query.html#query-string-syntax) can prove useful.
+The search tool available on the repository website is a friendly interface for the [API search](https://github.com/SCOAP3/scoap3-next/wiki/API-documentation) and is based on [ElasticSerach 2.4.1](https://www.elastic.co/guide/en/elasticsearch/reference/2.4/index.html). Here a summary is provided for the most frequent queries.
 
 # Facets
 The website provides the possibility to filter for date, country and journal through facets. These are visible before entering a search query and after it as well. On the results page there can be found the following facets:
@@ -7,7 +7,7 @@ The website provides the possibility to filter for date, country and journal thr
  * Journal: filters for the journal in which the article was published.
 
 # Queries using a query string
-It is possible to use a query string along with the facets. This will result in an AND logical connection between the query text and the selected facets.
+It is possible to use a query string along with the facets. This will result in an AND logical connection between the query text and the selected facets. For more advanced usage consulting the [ElasticSearch Query String documentation](https://www.elastic.co/guide/en/elasticsearch/reference/2.4/query-dsl-query-string-query.html#query-string-syntax) can prove useful.
 
 ## Frequently used queries
 ### Search by journal
