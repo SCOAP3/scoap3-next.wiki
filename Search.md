@@ -51,6 +51,8 @@ Search directly with the arXiv ID, without additional fields: `1808.02380`.
 
 ### Multiple filters
 If there is more than one phrase in the search text, those will be connected with logical `AND`.
+
+Example:
 * articles that are affiliated with Hungary **and** China. 
   * `country:Hungary country:China`
   * `country:Hungary AND country:China`
