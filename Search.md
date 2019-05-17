@@ -3,7 +3,7 @@ The search tool available on the repository website is a friendly interface for 
 *Note: ElasticSearch 2.4 will be upgraded to version 6 in the near future.*
 
 # Facets
-The website provides the possibility to filter for date, country, and journal through facets. These are visible before entering a search query and after it as well. On the results page there can be found the following facets:
+The website provides the possibility to filter for date, country, and journal through facets. These are visible before entering a search query and after it as well. On the results page the following facets can be found:
  * Year: filters for the publication date. It is possible to select a single year or a range as well.
  * Country: filters for the affiliations of the authors. Only articles with at least one author having affiliated with the selected country will be displayed. Note that there is an AND relation between the selected countries.
  * Journal: filters for the journal in which the article was published.
