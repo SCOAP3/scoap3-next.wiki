@@ -4,8 +4,8 @@ The search tool available on the repository website is a friendly interface for 
 
 # Facets
 The website provides the possibility to filter for date, country, and journal through facets. These are visible before entering a search query and after it as well. On the results page the following facets can be found:
- * Year: filters for the publication date. It is possible to select a single year or a range as well.
- * Country: filters for the affiliations of the authors. Only articles with at least one author having affiliated with the selected country will be displayed. Note that there is an AND relation between the selected countries.
+ * Year: filters for the publication date. It is possible to select a single year or a range.
+ * Country: filters for the affiliations of the authors. Only articles with at least one author having an affiliation with the selected country will be displayed. Note that there is an AND relation between the selected countries.
  * Journal: filters for the journal in which the article was published.
 
 # Queries using a query string
@@ -33,7 +33,7 @@ It is possible to use a query string along with the facets. This will result in 
 Note: `date:2019` is equivalent to `date:2019-01-01`.
 
 ### Search by country
-* On the main page select tab SCOAP3 partner countries and select one of the countries on the list, or
+* On the main page, select tab SCOAP3 partner countries and select one of the countries on the list, or
 * on the results page, use a Country filter from the facet on the left hand side - this supports multiple selections.
 * Enter the desired country as a query using `country` field: `country:Hugnary` or `country:USA`
 
