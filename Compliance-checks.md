@@ -23,4 +23,4 @@ Each article **can** include copyright information, but the copyright must not b
 The articles must be licensed under a Creative Commons Attribution License (CC-BY) and has to include the corresponding marking. (e.g. `Open Access under CC-BY license`)
 
 ## Notes
-* publisher, journal, DOI and arXiv fields are stored together with other compliance information outside of the articles metadata - this is useful when the record is deleted from repository but we still need to know that this situation had occured.
+* publisher, journal, DOI and arXiv fields are stored together with other compliance information outside of the articles metadata - this is useful when the record is deleted from repository but we still need to know about this.
