@@ -1,5 +1,6 @@
 * [Home](https://github.com/SCOAP3/scoap3-next/wiki)
 * The repository
+  * [Tools](https://github.com/SCOAP3/scoap3-next/wiki/Tools)
   * [Compliance checks](https://github.com/SCOAP3/scoap3-next/wiki/Compliance-checks)
   * [Search](https://github.com/SCOAP3/scoap3-next/wiki/Search)
   * [JSON API](https://github.com/SCOAP3/scoap3-next/wiki/API-documentation)
