@@ -35,7 +35,7 @@ Note: `date:2019` is equivalent to `date:2019-01-01`.
 ### Search by country
 * On the main page, select tab SCOAP3 partner countries and select one of the countries on the list, or
 * on the results page, use a Country filter from the facet on the left hand side - this supports multiple selections.
-* Enter the desired country as a query using `country` field: `country:Hugnary` or `country:USA`
+* Enter the desired country as a query using `country` field: `country:Hungary` or `country:USA`
 
 Note: only articles that have affiliation with all selected countries will be displayed. The list of available countries (visible in facets) always depends on the current results, so if there is no article associated with a country that country won't be displayed in the filter.
 
