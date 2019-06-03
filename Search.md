@@ -19,7 +19,7 @@ It is possible to use a query string along with the facets. This will result in 
   * `journal:"Acta Physica Polonica B"`,
   * or using abbreviation `journal:APPB`.
 
-## Search by year
+### Search by year
 * Enter the desired year as a query using `year` keyword:
   * `year:2019`,
   * or a range search: `year:>=2017` - all articles published in 2017 or later
