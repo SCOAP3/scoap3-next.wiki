@@ -64,15 +64,24 @@ It is also possible to use the logical `OR` field if needed.
   * `country:Hungary OR country:China`
   * `country:(Hungary OR China)`
 
+## Negation
+It's also possible to negate something, with the `NOT` keyword.
+
+Example: articles that are affiliated with China but NOT with Hungary (following three queries are identical in their meaning):
+  
+  * `country:(NOT Hungary) country:China`
+  * `country:(NOT Hungary) AND country:China`
+  * `country:((NOT Hungary) AND China)`
+
 ## Usable fields
 * `journal`: contains the journal in which the article was published.
 * `author`: contains all the full names of the authors.
 * `country`: contains all the countries from the affiliations.
-* `affiliation`: contains all the affiliations from the authors.
-* `control_number`: contains the internal identifier assigned to the record (former recid). 
+* `affiliation`: contains all the affiliations from the authors. Note that the affiliations are as they were sent by the publishers, so the same institute can have different representations.
+* `control_number`: contains the internal identifier assigned to the record (former recid).
 * `record_creation_date`: contains the date when the record was (first) added to the SCOAP3 repository.
 * `title`: contains the titles of the article.
 * `doi`: contains the dois of the article.
-* `date`: alias for the `record_creation_date`
+* `date`: contains the date of publication.
 
 **Note: all fields are case-sensitive.**
