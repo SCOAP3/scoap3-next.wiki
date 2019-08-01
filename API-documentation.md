@@ -2,8 +2,8 @@
 SCOAP3 API allows search and harvest of all articles metadata and its fulltext files. The limitation is that maximum number of articles metadata downloaded per request is 10; this can be changed when using the **unlimited API** as a [registered partner](https://github.com/SCOAP3/scoap3-next/wiki/For-partners). All data are exported in JSON format.
 
 ## Basic request
-Base URL for SCOAP3 API is: [https://beta.scoap3.org/api/records](https://beta.scoap3.org/api/records). To perform an easy search one can use the `q` parameter to specify a single search pattern.
-**Example URL:** [https://beta.scoap3.org/api/records/?q=higgs](https://beta.scoap3.org/api/records/?q=higgs)
+Base URL for SCOAP3 API is: [https://repo.scoap3.org/api/records](https://repo.scoap3.org/api/records). To perform an easy search one can use the `q` parameter to specify a single search pattern.
+**Example URL:** [https://repo.scoap3.org/api/records/?q=higgs](https://repo.scoap3.org/api/records/?q=higgs)
 
 ## Request parameters
 <table>
@@ -33,10 +33,10 @@ Base URL for SCOAP3 API is: [https://beta.scoap3.org/api/records](https://beta.s
 The `q` parameter contains a query search pattern. Pattern can be a **single search term**, contain a **logical operator AND, OR**, use any of metadata JSON fields or use additional filters.
 
 **Examples of search patterns:**
-* [higgs](https://beta.scoap3.org/api/records/?q=higgs)
-* [ATLAS OR CMS](https://beta.scoap3.org/api/records/?q=ATLAS%20OR%20CMS)
-* [authors.surname:Stoica](https://beta.scoap3.org/api/records/?q=authors.surname:Stoica)
-* [dois:"10.1155/2018/4130417"](https://beta.scoap3.org/api/records/?q=doi:%2210.1155%2F2018%2F4130417%22)
+* [higgs](https://repo.scoap3.org/api/records/?q=higgs)
+* [ATLAS OR CMS](https://repo.scoap3.org/api/records/?q=ATLAS%20OR%20CMS)
+* [authors.surname:Stoica](https://repo.scoap3.org/api/records/?q=authors.surname:Stoica)
+* [dois:"10.1155/2018/4130417"](https://repo.scoap3.org/api/records/?q=doi:%2210.1155%2F2018%2F4130417%22)
 
 ## Example result
 <pre>
@@ -83,10 +83,10 @@ The `q` parameter contains a query search pattern. Pattern can be a **single sea
         "created": "2018-10-10T07:30:29.061397+00:00",
         "id": 43025,
         "links": {
-          "self": "https://beta.scoap3.org/api/records/43025"
+          "self": "https://repo.scoap3.org/api/records/43025"
         },
         "metadata": {
-          "$schema": "http://beta.scoap3.org/schemas/hep.json",
+          "$schema": "http://repo.scoap3.org/schemas/hep.json",
           "_files": [
             {
               "bucket": "0369e325-67fc-4abe-bde3-d0d6c7387836",
@@ -106,7 +106,7 @@ The `q` parameter contains a query search pattern. Pattern can be a **single sea
             }
           ],
           "_oai": {
-            "id": "oai:beta.scoap3.org:43025",
+            "id": "oai:repo.scoap3.org:43025",
             "sets": [
               "AHEP"
             ],
@@ -212,18 +212,18 @@ The `q` parameter contains a query search pattern. Pattern can be a **single sea
     "total": 1
   },
   "links": {
-    "self": "https://beta.scoap3.org/api/records/?sort=-record_creation_date&q=doi%3A%2210.1155%2F2018%2F4130417%22&page=1&size=10"
+    "self": "https://repo.scoap3.org/api/records/?sort=-record_creation_date&q=doi%3A%2210.1155%2F2018%2F4130417%22&page=1&size=10"
   }
 }
 </pre>
 
 # Metadata
 ## Example record
-Bellow the metadata of [record 43025](https://beta.scoap3.org/records/43025) can be seen.
+Bellow the metadata of [record 43025](https://repo.scoap3.org/records/43025) can be seen.
 
 <pre>
 {
-  "$schema": "http://beta.scoap3.org/schemas/hep.json",
+  "$schema": "http://repo.scoap3.org/schemas/hep.json",
   "_files": [
     {
       "bucket": "0369e325-67fc-4abe-bde3-d0d6c7387836",
@@ -243,7 +243,7 @@ Bellow the metadata of [record 43025](https://beta.scoap3.org/records/43025) can
     }
   ],
   "_oai": {
-    "id": "oai:beta.scoap3.org:43025",
+    "id": "oai:repo.scoap3.org:43025",
     "sets": [
       "AHEP"
     ],
@@ -346,7 +346,7 @@ Bellow the metadata of [record 43025](https://beta.scoap3.org/records/43025) can
 </pre>
 
 ## JSON Schema
-The schema describing the metadata used to export data from the repository is available here: [http://beta.scoap3.org/schemas/hep.json](http://beta.scoap3.org/schemas/hep.json).
+The schema describing the metadata used to export data from the repository is available here: [http://repo.scoap3.org/schemas/hep.json](http://repo.scoap3.org/schemas/hep.json).
 
 ## JSON tag description
 Most of the JSON fields are self explanatory but the summary can be found below.
@@ -478,8 +478,8 @@ Most of the JSON fields are self explanatory but the summary can be found below.
 </table>
 
 # Downloading files
-Files can be downloaded one-by-one only. Links to files can be constructed in the following way: `https://beta.scoap3.org/api/files/` + `bucket` + `/` + `key`
+Files can be downloaded one-by-one only. Links to files can be constructed in the following way: `https://repo.scoap3.org/api/files/` + `bucket` + `/` + `key`
 
 Links (for the same record as in the example) will look like this:
-* [https://beta.scoap3.org/api/files/0369e325-67fc-4abe-bde3-d0d6c7387836/10.1155/2018/4130417.pdf](https://beta.scoap3.org/api/files/0369e325-67fc-4abe-bde3-d0d6c7387836/10.1155/2018/4130417.pdf)
-* [https://beta.scoap3.org/api/files/0369e325-67fc-4abe-bde3-d0d6c7387836/10.1155/2018/4130417.xml](https://beta.scoap3.org/api/files/0369e325-67fc-4abe-bde3-d0d6c7387836/10.1155/2018/4130417.xml)
+* [https://repo.scoap3.org/api/files/0369e325-67fc-4abe-bde3-d0d6c7387836/10.1155/2018/4130417.pdf](https://repo.scoap3.org/api/files/0369e325-67fc-4abe-bde3-d0d6c7387836/10.1155/2018/4130417.pdf)
+* [https://repo.scoap3.org/api/files/0369e325-67fc-4abe-bde3-d0d6c7387836/10.1155/2018/4130417.xml](https://repo.scoap3.org/api/files/0369e325-67fc-4abe-bde3-d0d6c7387836/10.1155/2018/4130417.xml)
