@@ -7,5 +7,5 @@
   * [OAI-PMH API](https://github.com/SCOAP3/scoap3-next/wiki/OAI-PMH-API)
 * [For partners](https://github.com/SCOAP3/scoap3-next/wiki/For-partners)
   * [Registration](https://github.com/SCOAP3/scoap3-next/wiki/Partners-registration)
-  * [authorized API access](https://github.com/SCOAP3/scoap3-next/wiki/Authorized-API-access)
+  * [Authorized API access](https://github.com/SCOAP3/scoap3-next/wiki/Authorized-API-access)
   * [Tools](https://github.com/SCOAP3/scoap3-next/wiki/Tools)
