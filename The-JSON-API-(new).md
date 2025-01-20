@@ -179,8 +179,8 @@ Most of the JSON fields are self explanatory but the summary can be found below.
 It is possible to get only a subset of available fields using the `_source` parameter. All above mentioned fields and subfields can be used. Multiple fields have to be separated by a comma (`,`).
 
 Examples:
-* [https://backend.scoap3.org/api/search/article/?_source=control_number](https://repo.scoap3.org/api/records?_source=control_number): to query only the control numbers
-* [https://backend.scoap3.org/api/search/article/?_source=control_number,authors.affiliations.country](https://repo.scoap3.org/api/records?_source=control_number,authors.affiliations.country): to query control numbers and the countries the author is affiliated, using the `affiliations` and `country` subfields.
+* [https://backend.scoap3.org/api/search/article/?_source=control_number](https://backend.scoap3.org/api/search/article/?_source=control_number): to query only the control numbers
+* [https://backend.scoap3.org/api/search/article/?_source=control_number,authors.affiliations.country](https://backend.scoap3.org/api/search/article/?_source=control_number,authors.affiliations.country): to query control numbers and the countries the author is affiliated, using the `affiliations` and `country` subfields.
 
 # Downloading files
 Files can be downloaded one-by-one only. Links to files can be constructed in the following way: `https://scoap3-prod-backend.s3.cern.ch/media/files/` + `key`
