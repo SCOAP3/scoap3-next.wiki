@@ -35,7 +35,7 @@ The `search` parameter contains a query search pattern. Pattern can be a **singl
 **Examples of search patterns:**
 * [higgs](https://backend.scoap3.org/api/search/article/?format=json&search=higgs)
 * [ATLAS OR CMS](https://backend.scoap3.org/api/search/article/?format=json&search=ATLAS%20OR%20CMS)
-* [authors.last_name:Stoica](https://backend.scoap3.org/api/search/article/?format=json&search=authors_last_name:Stoica)
+* [authors.last_name:Stoica](https://backend.scoap3.org/api/search/article/?format=json&search=authors.last_name:Stoica)
 * ["10.1155/2018/4130417"](https://backend.scoap3.org/api/search/article/?format=json&search=%2210.1155%2F2018%2F4130417%22)
 
 # Metadata
