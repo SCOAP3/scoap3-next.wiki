@@ -183,8 +183,8 @@ Examples:
 * [https://repo.scoap3.org/api/records?_source=control_number,authors.affiliations.country](https://repo.scoap3.org/api/records?_source=control_number,authors.affiliations.country): to query control numbers and the countries the author is affiliated, using the `affiliations` and `country` subfields.
 
 # Downloading files
-Files can be downloaded one-by-one only. Links to files can be constructed in the following way: `https://repo.scoap3.org/api/files/` + `bucket` + `/` + `key`
+Files can be downloaded one-by-one only. Links to files can be constructed in the following way: `https://scoap3-prod-backend.s3.cern.ch/media/files/` + `key`
 
 Links (for the same record as in the example) will look like this:
-* [https://repo.scoap3.org/api/files/0369e325-67fc-4abe-bde3-d0d6c7387836/10.1155/2018/4130417.pdf](https://repo.scoap3.org/api/files/0369e325-67fc-4abe-bde3-d0d6c7387836/10.1155/2018/4130417.pdf)
-* [https://repo.scoap3.org/api/files/0369e325-67fc-4abe-bde3-d0d6c7387836/10.1155/2018/4130417.xml](https://repo.scoap3.org/api/files/0369e325-67fc-4abe-bde3-d0d6c7387836/10.1155/2018/4130417.xml)
+* [https://scoap3-prod-backend.s3.cern.ch/media/files/43025/10.1155/2018/4130417.pdf](https://scoap3-prod-backend.s3.cern.ch/media/files/43025/10.1155/2018/4130417.pdf)
+* [https://scoap3-prod-backend.s3.cern.ch/media/files/43025/10.1155/2018/4130417.xml](https://scoap3-prod-backend.s3.cern.ch/media/files/43025/10.1155/2018/4130417.xml)
