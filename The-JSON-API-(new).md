@@ -23,7 +23,7 @@ Base URL for SCOAP3 API is: [https://backend.scoap3.org/api/search/article/?form
     <td>number of returned results (max 10 for not authorized queries)</td>
   </tr>
   <tr>
-    <td><b>page</b></td>
+    <td><b>page_size</b></td>
     <td>number of page in results</td>
   </tr>
 </tbody>
