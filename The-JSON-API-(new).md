@@ -2,8 +2,8 @@
 SCOAP3 API allows search and harvest of all articles metadata and its fulltext files. The limitation is that maximum number of articles metadata downloaded per request is 10; this can be changed when using the **unlimited API** as a [registered partner](https://github.com/SCOAP3/scoap3-next/wiki/For-partners). All data are exported in JSON format.
 
 ## Basic request
-Base URL for SCOAP3 API is: [https://repo.scoap3.org/api/records](https://repo.scoap3.org/api/records). To perform an easy search one can use the `q` parameter to specify a single search pattern.
-**Example URL:** [https://repo.scoap3.org/api/records/?q=higgs](https://repo.scoap3.org/api/records/?q=higgs)
+Base URL for SCOAP3 API is: [https://backend.scoap3.org/api/search/article/?format=json](https://backend.scoap3.org/api/search/article/?format=json). To perform an easy search one can use the `search` parameter to specify a single search pattern.
+**Example URL:** [https://backend.scoap3.org/api/search/article/?format=json&search=higgs](https://backend.scoap3.org/api/search/article/?format=json&search=higgs)
 
 ## Request parameters
 <table>
@@ -15,7 +15,7 @@ Base URL for SCOAP3 API is: [https://repo.scoap3.org/api/records](https://repo.s
  </thead>
  <tbody>
   <tr>
-    <td><b>q</b></td>
+    <td><b>search</b></td>
     <td>pattern</td>
   </tr>
   <tr>
@@ -30,13 +30,13 @@ Base URL for SCOAP3 API is: [https://repo.scoap3.org/api/records](https://repo.s
 </table>
 
 ## Search pattern parameters
-The `q` parameter contains a query search pattern. Pattern can be a **single search term**, contain a **logical operator AND, OR**, use any of metadata JSON fields or use additional filters.
+The `search` parameter contains a query search pattern. Pattern can be a **single search term**, contain a **logical operator AND, OR**, use any of metadata JSON fields or use additional filters.
 
 **Examples of search patterns:**
-* [higgs](https://repo.scoap3.org/api/records/?q=higgs)
-* [ATLAS OR CMS](https://repo.scoap3.org/api/records/?q=ATLAS%20OR%20CMS)
-* [authors.surname:Stoica](https://repo.scoap3.org/api/records/?q=authors.surname:Stoica)
-* [dois:"10.1155/2018/4130417"](https://repo.scoap3.org/api/records/?q=doi:%2210.1155%2F2018%2F4130417%22)
+* [higgs](https://backend.scoap3.org/api/search/article/?format=json&search=higgs)
+* [ATLAS OR CMS](https://backend.scoap3.org/api/search/article/?format=json&search=ATLAS%20OR%20CMS)
+* [authors.surname:Stoica](https://backend.scoap3.org/api/search/article/?format=json&search=authors.surname:Stoica)
+* [dois:"10.1155/2018/4130417"](https://backend.scoap3.org/api/search/article/?format=json&search:%2210.1155%2F2018%2F4130417%22)
 
 ## Example result
 <pre>
