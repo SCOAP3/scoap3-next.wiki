@@ -179,7 +179,7 @@ Most of the JSON fields are self explanatory but the summary can be found below.
 It is possible to get only a subset of available fields using the `fields` parameter. All above mentioned fields and subfields can be used. Multiple fields have to be separated by a comma (`,`).
 
 Examples:
-* [https://backend.scoap3.org/api/search/article/?format=json&fields=control_number](https://backend.scoap3.org/api/search/article/?fields=control_number&format=json): to query only the control numbers
+* [https://backend.scoap3.org/api/search/article/?format=json&fields=authors](https://backend.scoap3.org/api/search/article/?fields=authors&format=json): to query only the control numbers
 
 # Downloading files
 Files can be downloaded one-by-one only. Links to files can be constructed in the following way: `https://scoap3-prod-backend.s3.cern.ch/media/files/` + `key`
