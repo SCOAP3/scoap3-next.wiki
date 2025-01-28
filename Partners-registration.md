@@ -4,4 +4,4 @@ After your registration is accepted, you will receive via email the credentials 
 After your registration is accepted we will send you an email with your login and password to access your user page. Login page is located [here](https://backend.scoap3.org/admin/login) or accessible from the link in top right corner of SCOAP3 Repository page.
 
 More information on API can be found by following the link below:
-* [API Documentation](https://github.com/SCOAP3/scoap3-next/wiki/JSON-API (Legacy))
+* [API Documentation](https://github.com/SCOAP3/scoap3-next/wiki/JSON-API-(legacy-schema))
