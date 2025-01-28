@@ -2,8 +2,8 @@
 SCOAP3 API allows search and harvest of all articles metadata and its fulltext files. The limitation is that maximum number of articles metadata downloaded per request is 10; this can be changed when using the **unlimited API** as a [registered partner](https://github.com/SCOAP3/scoap3-next/wiki/For-partners). All data are exported in JSON format.
 
 ## Basic request
-Base URL for SCOAP3 API is: [https://backend.scoap3.org/api/search/article/?format=json](https://backend.scoap3.org/api/search/article/?format=json). To perform an easy search one can use the `search` parameter to specify a single search pattern.
-**Example URL:** [https://backend.scoap3.org/api/search/article/?format=json&search=higgs](https://backend.scoap3.org/api/search/article/?format=json&search=higgs)
+Base URL for SCOAP3 API is: [https://backend.scoap3.org/api/search/records/?format=json](https://backend.scoap3.org/api/search/records/?format=json). To perform an easy search one can use the `search` parameter to specify a single search pattern.
+**Example URL:** [https://backend.scoap3.org/api/search/records/?format=json&search=higgs](https://backend.scoap3.org/api/search/records/?format=json&search=higgs)
 
 ## Request parameters
 <table>
@@ -33,10 +33,10 @@ Base URL for SCOAP3 API is: [https://backend.scoap3.org/api/search/article/?form
 The `search` parameter contains a query search pattern. Pattern can be a **single search term**, contain a **logical operator AND, OR**, use any of metadata JSON fields or use additional filters.
 
 **Examples of search patterns:**
-* [higgs](https://backend.scoap3.org/api/search/article/?format=json&search=higgs)
-* [ATLAS OR CMS](https://backend.scoap3.org/api/search/article/?format=json&search=ATLAS%20OR%20CMS)
-* [authors.last_name:Stoica](https://backend.scoap3.org/api/search/article/?format=json&search=authors.last_name:Stoica)
-* ["10.1155/2018/4130417"](https://backend.scoap3.org/api/search/article/?format=json&search=%2210.1155%2F2018%2F4130417%22)
+* [higgs](https://backend.scoap3.org/api/search/records/?format=json&search=higgs)
+* [ATLAS OR CMS](https://backend.scoap3.org/api/search/records/?format=json&search=ATLAS%20OR%20CMS)
+* [authors.last_name:Stoica](https://backend.scoap3.org/api/search/records/?format=json&search=authors.last_name:Stoica)
+* ["10.1155/2018/4130417"](https://backend.scoap3.org/api/search/records/?format=json&search=%2210.1155%2F2018%2F4130417%22)
 
 # Metadata
 ## Example record
