@@ -7,11 +7,11 @@ SCOAP3 journals are open for any scientist to publish without any financial barr
 Table of content
 * [Home](https://github.com/SCOAP3/scoap3-next/wiki)
 * The repository
-  * [Compliance checks](https://github.com/SCOAP3/scoap3-next/wiki/Compliance-checks)
-  * [Search](https://github.com/SCOAP3/scoap3-next/wiki/Search)
-  * [JSON API](https://github.com/SCOAP3/scoap3-next/wiki/API-documentation)
-  * [OAI-PMH API](https://github.com/SCOAP3/scoap3-next/wiki/OAI-PMH-API)
-* [For partners](https://github.com/SCOAP3/scoap3-next/wiki/For-partners)
-  * [Registration](https://github.com/SCOAP3/scoap3-next/wiki/Partners-registration)
-  * [Authorized API access](https://github.com/SCOAP3/scoap3-next/wiki/Authorized-API-access)
-  * [Tools](https://github.com/SCOAP3/scoap3-next/wiki/Tools)
+  * [Compliance checks](https://github.com/SCOAP3/scoap3-next/wiki/Compliance-checks) - Legacy
+  * [Search](https://github.com/SCOAP3/scoap3-next/wiki/Search) - Legacy
+  * [JSON API](https://github.com/SCOAP3/scoap3-next/wiki/API-documentation) - Legacy
+  * [OAI-PMH API](https://github.com/SCOAP3/scoap3-next/wiki/OAI-PMH-API) - Legacy
+* [For partners](https://github.com/SCOAP3/scoap3-next/wiki/For-partners) - Legacy
+  * [Registration](https://github.com/SCOAP3/scoap3-next/wiki/Partners-registration) - Legacy
+  * [Authorized API access](https://github.com/SCOAP3/scoap3-next/wiki/Authorized-API-access) - Legacy
+  * [Tools](https://github.com/SCOAP3/scoap3-next/wiki/Tools) - Legacy
