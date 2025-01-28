@@ -9,5 +9,5 @@
   * [Tools](https://github.com/SCOAP3/scoap3-next/wiki/Tools)
 
 * Repository (New)
-* [For partners](https://github.com/SCOAP3/scoap3-next/wiki/For-partners)
+  * [For partners](https://github.com/SCOAP3/scoap3-next/wiki/For-partners)
   * [Registration](https://github.com/SCOAP3/scoap3-next/wiki/Partners-registration)
