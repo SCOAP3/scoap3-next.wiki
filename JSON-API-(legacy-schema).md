@@ -2,8 +2,8 @@
 SCOAP3 API allows search and harvest of all articles metadata and its fulltext files. The limitation is that maximum number of articles metadata downloaded per request is 10; this can be changed when using the **unlimited API** as a [registered partner](https://github.com/SCOAP3/scoap3-next/wiki/For-partners). All data are exported in JSON format.
 
 ## Basic request
-Base URL for SCOAP3 API is: [https://backend.scoap3.org/api/search/records/?format=json](https://backend.scoap3.org/api/search/records/?format=json). To perform an easy search one can use the `search` parameter to specify a single search pattern.
-**Example URL:** [https://backend.scoap3.org/api/search/records/?format=json&search=higgs](https://backend.scoap3.org/api/search/records/?format=json&search=higgs)
+Base URL for SCOAP3 API is: [https://repo.scoap3.org/api/search/records/?format=json](https://repo.scoap3.org/api/search/records/?format=json). To perform an easy search one can use the `search` parameter to specify a single search pattern.
+**Example URL:** [https://repo.scoap3.org/api/search/records/?format=json&search=higgs](https://repo.scoap3.org/api/search/records/?format=json&search=higgs)
 
 ## Request parameters
 <table>
@@ -33,14 +33,14 @@ Base URL for SCOAP3 API is: [https://backend.scoap3.org/api/search/records/?form
 The `search` parameter contains a query search pattern. Pattern can be a **single search term**, contain a **logical operator AND, OR**, use any of metadata JSON fields or use additional filters.
 
 **Examples of search patterns:**
-* [higgs](https://backend.scoap3.org/api/search/records/?format=json&search=higgs)
-* [ATLAS OR CMS](https://backend.scoap3.org/api/search/records/?format=json&search=ATLAS%20OR%20CMS)
-* [authors.last_name:Stoica](https://backend.scoap3.org/api/search/records/?format=json&search=authors.last_name:Stoica)
-* ["10.1155/2018/4130417"](https://backend.scoap3.org/api/search/records/?format=json&search=%2210.1155%2F2018%2F4130417%22)
+* [higgs](https://repo.scoap3.org/api/search/records/?format=json&search=higgs)
+* [ATLAS OR CMS](https://repo.scoap3.org/api/search/records/?format=json&search=ATLAS%20OR%20CMS)
+* [authors.last_name:Stoica](https://repo.scoap3.org/api/search/records/?format=json&search=authors.last_name:Stoica)
+* ["10.1155/2018/4130417"](https://repo.scoap3.org/api/search/records/?format=json&search=%2210.1155%2F2018%2F4130417%22)
 
 # Metadata
 ## Example record
-Bellow the metadata of [record 43025](https://backend.scoap3.org/api/records/43025/?format=json) can be seen.
+Bellow the metadata of [record 43025](https://repo.scoap3.org/api/records/43025/?format=json) can be seen.
 
 
 ## JSON Schema
@@ -179,11 +179,11 @@ Most of the JSON fields are self explanatory but the summary can be found below.
 It is possible to get only a subset of available fields using the `fields` parameter. All above mentioned fields and subfields can be used. Multiple fields have to be separated by a comma (`,`).
 
 Examples:
-* [https://backend.scoap3.org/api/search/article/?format=json&fields=authors](https://backend.scoap3.org/api/search/article/?fields=authors&format=json): to query only the control numbers
+* [https://repo.scoap3.org/api/search/article/?format=json&fields=authors](https://repo.scoap3.org/api/search/article/?fields=authors&format=json): to query only the control numbers
 
 # Downloading files
-Files can be downloaded one-by-one only. Links to files can be constructed in the following way: `https://scoap3-prod-backend.s3.cern.ch/media/files/` + `key`
+Files can be downloaded one-by-one only. Links to files can be constructed in the following way: `https://scoap3-prod-repo.s3.cern.ch/media/files/` + `key`
 
 Links (for the same record as in the example) will look like this:
-* [https://scoap3-prod-backend.s3.cern.ch/media/files/43025/10.1155/2018/4130417.pdf](https://scoap3-prod-backend.s3.cern.ch/media/files/43025/10.1155/2018/4130417.pdf)
-* [https://scoap3-prod-backend.s3.cern.ch/media/files/43025/10.1155/2018/4130417.xml](https://scoap3-prod-backend.s3.cern.ch/media/files/43025/10.1155/2018/4130417.xml)
+* [https://scoap3-prod-repo.s3.cern.ch/media/files/43025/10.1155/2018/4130417.pdf](https://scoap3-prod-repo.s3.cern.ch/media/files/43025/10.1155/2018/4130417.pdf)
+* [https://scoap3-prod-repo.s3.cern.ch/media/files/43025/10.1155/2018/4130417.xml](https://scoap3-prod-repo.s3.cern.ch/media/files/43025/10.1155/2018/4130417.xml)
