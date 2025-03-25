@@ -33,14 +33,14 @@ Base URL for SCOAP3 API is: [https://repo.scoap3.org/api/records/?format=json](h
 The `search` parameter contains a query search pattern. Pattern can be a **single search term**, contain a **logical operator AND, OR**, use any of metadata JSON fields or use additional filters.
 
 **Examples of search patterns:**
-* [higgs](https://repo.scoap3.org/api/search/records/?format=json&search=higgs)
-* [ATLAS OR CMS](https://repo.scoap3.org/api/search/records/?format=json&search=ATLAS%20OR%20CMS)
-* [authors.last_name:Stoica](https://repo.scoap3.org/api/search/records/?format=json&search=authors.last_name:Stoica)
-* ["10.1155/2018/4130417"](https://repo.scoap3.org/api/search/records/?format=json&search=%2210.1155%2F2018%2F4130417%22)
+* [higgs](https://repo.scoap3.org/api/records/?format=json&search=higgs)
+* [ATLAS OR CMS](https://repo.scoap3.org/api/records/?format=json&search=ATLAS%20OR%20CMS)
+* [authors.last_name:Stoica](https://repo.scoap3.org/api/records/?format=json&search=authors.last_name:Stoica)
+* ["10.1155/2018/4130417"](https://repo.scoap3.org/api/records/?format=json&search=%2210.1155%2F2018%2F4130417%22)
 
 # Metadata
 ## Example record
-Bellow the metadata of [record 43025](https://repo.scoap3.org/api/records/43025/?format=json) can be seen.
+Below the metadata of [record 43025](https://repo.scoap3.org/api/records/43025/?format=json) can be seen.
 
 
 ## JSON Schema
