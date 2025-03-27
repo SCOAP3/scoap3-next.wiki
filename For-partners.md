@@ -1,5 +1,5 @@
 SCOAP3 is organized as a partnership with CERN playing the role of the Host Organisation, as it does for the large international collaborations performing experiments at the LHC collider. Currently SCOAP3 comprises over 3,000 libraries and library consortia, universities, research institutions and funding agencies from 47 countries. In addition 3 intergovernmental organizations (IGOs) are partners of SCOAP3: the European Organisation for Nuclear Research (CERN), the International Atomic Energy Agency (IAEA) and the Joint Institute for Nuclear Research (JINR).
 
-Partners can [register](https://github.com/SCOAP3/scoap3-next/wiki/Partners-registration) to get access to export tools and [unlimited API harvesting](https://github.com/SCOAP3/scoap3-next/wiki/JSON-API-(legacy-schema)). 
+Partners can [register](https://github.com/SCOAP3/scoap3-next/wiki/Partners-registration) to get access to [export tools](https://github.com/SCOAP3/scoap3-next/wiki/Export-tools) and [unlimited API harvesting](https://github.com/SCOAP3/scoap3-next/wiki/JSON-API-(legacy-schema)). 
 
 Find out more information about [SCOAP3 Participating Countries](https://scoap3.org/participating-countries/).
