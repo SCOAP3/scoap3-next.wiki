@@ -5,4 +5,5 @@ Login page is located [here](https://repo.scoap3.org/admin/login) or accessible 
 
 More information services available for partners can be found by following the links below:
 * [API Documentation](https://github.com/SCOAP3/scoap3-next/wiki/JSON-API-(legacy-schema))
+* [Export tools](https://github.com/SCOAP3/scoap3-next/wiki/Export-tools)
 
