@@ -1,11 +1,9 @@
-# Tools
+# Export tools
 
-The new repository provides self-service features, so called tools, for frequently asked documents, such as an export file containing all the articles and authors with affiliations for a given time period and a given country.
-These tools are accessible after login on the following page: [https://repo.scoap3.org/tools/](https://repo.scoap3.org/tools/).
+The SCOAP3 repository provides self-service features to export files containing articles and authors with affiliations for a given time period and a given country.
+These tools are accessible after login on the following page: [https://repo.scoap3.org/admin/tools/(https://repo.scoap3.org/admin/tools/).
 
-The results for each request will be sent via email to the logged in user's email address. Please note that the data generation (depending on the filters) can take even 5-10 minutes.
-
-The result itself is a compressed csv file, which is importable to Excel.
+The results for each request can be downloaded as .csv file, which is importable to Excel.
 
 ## Available tools
 ### Affiliations export
@@ -41,9 +39,9 @@ Exported columns:
  * country: country of the author's affiliation.
  * affiliation: name of the affiliation. Note that all affiliations are provided by the publishers/authors and are not cleaned.
 
-Available filters: year and country. The year filter only supports a single year, not a range. Similarly, the country filter cannot contain more then one country, and should contain the name of the country exactly as it is written in the search page.
+Available filters: year and country. The year filter only supports a single year, not a range. Similarly, the country filter cannot contain more then one country, and should contain the name of the country XXXX.
 
-Please note, that this csv file can be large due to som articles having many (more then a thousand) authors.
+Please note, that this .csv file can be large due to some articles having many (more then a thousand) authors.
 
 ### Search export
 The search export tool makes it possible to export a result of a search on the user-interface. To use it make a search on [https://repo.scoap3.org/search](https://repo.scoap3.org/search) and click on the "Found X results" link under the search-bar.
